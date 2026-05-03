@@ -1,0 +1,13 @@
+<h1>Todo リスト</h1>
+
+<p>現在のTodo数: <%= @todos.length %></p>
+
+<% if @todos.empty? %>
+  <p>Todoがありません。</p>
+<% else %>
+  <ul>
+    <% @todos.each do |todo| %>
+      <li><%= todo[:title] %></li>
+    <% end %>
+  </ul>
+<% end %>

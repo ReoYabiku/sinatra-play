@@ -1,0 +1,5 @@
+body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
+nav a { margin-right: 10px; }
+.flash-success { background: #d4edda; padding: 10px; border-radius: 4px; color: #155724; }
+.flash-error   { background: #f8d7da; padding: 10px; border-radius: 4px; color: #721c24; }
+.done { text-decoration: line-through; color: #888; }
